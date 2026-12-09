@@ -3,7 +3,7 @@
  "package": "aenum",
  "version": "1.0.0",
  "title": "مكتبة aenum للغة APL",
- "description": "مكتبة aenum للغة APL. كلمات عربية للغة APL تلف حزمة aenum.",
+ "description": "تعدادات متقدمة بأسماء عربية: قيم Enum وFlag وNamedTuple وثوابت مسمّاة، متوافقة مع تعدادات بايثون.",
  "entry": "aenum_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
